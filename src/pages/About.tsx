@@ -222,7 +222,7 @@ const About = () => {
                     </div>
                     <div>
                       <h3 className="text-lg font-semibold mb-1">Email</h3>
-                      <p className="text-gray-600">itelliailabs@gmail.com</p>
+                      <p className="text-gray-600">hello@intelliailabs.site/p>
                     </div>
                   </div>
                 </Card>
