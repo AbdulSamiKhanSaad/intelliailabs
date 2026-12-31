@@ -31,10 +31,10 @@ const FooterSection = () => (
         <div className="space-y-4">
           <h4 className="text-lg font-semibold text-white">Contact Info</h4>
           <ul className="space-y-2 text-sm">
-            <li>123 Business Street</li>
-            <li>City, State 12345</li>
+            {/* <li>123 Business Street</li>
+            <li>City, State 12345</li> */}
             <li>Phone: (+92) 332-855-6537</li>
-            <li>Email: itelliailabs@gmail.com</li>
+            <li>Email: hello@intelliailabs.site</li>
           </ul>
         </div>
         
